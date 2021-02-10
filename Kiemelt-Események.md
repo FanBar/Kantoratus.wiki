@@ -2,7 +2,7 @@ Mivel a demo és az éles környezet ugyanazt az adatbázist használja, ezért 
 
 # Kiemelt események kezelése
 1. Lépjünk be az adatbáziskezelő felületre itt: https://sql.aspnet.hu/mylittleadmin.aspx.
-2. `User Databases` / `KFOLD_kantoratus` / `Details` / `Tables` / `Events` / `Detais` / ![Open Table](https://github.com/FanBar/Kantoratus/blob/main/Docs/Wiki/Events/OpenTable.PNG?raw=true) (Első ikon a táblázat fölött,)
+2. `User Databases` / `KFOLD_kantoratus` / `Details` / `Tables` / `Events` / `Details` / ![Open Table](https://github.com/FanBar/Kantoratus/blob/main/Docs/Wiki/Events/OpenTable.PNG?raw=true) (Első ikon a táblázat fölött,)
 
 
 
