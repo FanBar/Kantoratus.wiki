@@ -1,0 +1,1 @@
+Dokumentáció a Fővárosi Protestáns Kántorátus weboldalához.
