@@ -1,7 +1,7 @@
 Mivel a demo és az éles környezet ugyanazt az adatbázist használja, ezért az itteni módosítások mindkét környezetben megjelennek.
 
 # Kiemelt események kezelése
-1. Lépjünk be az adatbáziskezelő felületre.
+1. Lépjünk be az adatbáziskezelő felületre itt: https://sql.aspnet.hu/mylittleadmin.aspx.
 2. `User Databases` / `KFOLD_kantoratus` / `Details` / `Tables` / `Events` / `Detais` / `Open Table` (Első ikon a táblázat fölött)
 
 A táblázatban nem Év/Sorrend sorrendben jelennek meg az események, hanem a hozzáadás sorrendjében. A weboldalon már Év/Sorrend sorrendben fognak megjelenni.
@@ -57,9 +57,9 @@ Tegyük a szöveget `**` és `/**` közé.
 ```
 
 ## Hivatkozás
-Szimpla zárójelbe (`()`) tegyük a szöveget, amit kattinhatóvá szeretnénk tenni. Magát a hivatkozást pedig szögletes zárójelbe tegyük (`[]`). A szögletes zárójelben lévő rész nem lesz látható.
+Szügletes zárójelbe (`[]`) tegyük a szöveget, amit kattinhatóvá szeretnénk tenni. Magát a hivatkozást pedig szimpla zárójelbe tegyük (`()`). A szimpla zárójelben lévő rész nem lesz látható.
 
 ### Példa
 ```
-¶Kattints (ide)[http://www.kantoratus.hu/].§
+¶Kattints [ide](http://www.kantoratus.hu/).§
 ```
