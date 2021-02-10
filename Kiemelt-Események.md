@@ -29,5 +29,4 @@ Tegyük a szöveget `####` és `/####` közé. Az alcímet nem szükséges bekez
 ```
 #### Alcím /####
 ¶Lorem ipsum.§
-¶Dolor sit amet.§
 ```
