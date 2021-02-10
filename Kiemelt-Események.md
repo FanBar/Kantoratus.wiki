@@ -5,7 +5,7 @@
 A táblázatban nem Év/Sorrend sorrendben jelennek meg az események, hanem a hozzáadás sorrendjében. A weboldalon már Év/Sorrend sorrendben fognak megjelenni.
 
 # Új esemény létrehozása
-1. Kattintsunk a `New...` (táblázat fölötti ikon).
+1. Kattintsunk a `New...` gombra (táblázat fölötti ikon).
 2. [Szerkesszük meg az esemény részleteit](https://github.com/FanBar/Kantoratus/wiki/Kiemelt-Esem%C3%A9nyek#szerkeszt%C3%A9s).
 
 # Szerkesztés
