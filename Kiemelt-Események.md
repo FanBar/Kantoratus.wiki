@@ -46,7 +46,7 @@ Tegyük a szöveget `**` és `/**` közé.
 
 ### Példa
 ```
-¶Lorem *ipsum/*.§
+¶Lorem **ipsum/**.§
 ```
 
 ## Hivatkozás
