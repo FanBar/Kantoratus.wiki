@@ -1,3 +1,5 @@
+Mivel a demo és az éles környezet ugyanazt az adatbázist használja, ezért az itteni módosítások mindkét környezetben megjelennek.
+
 # Kiemelt események kezelése
 1. Lépjünk be az adatbáziskezelő felületre.
 2. `User Databases` / `KFOLD_kantoratus` / `Details` / `Tables` / `Events` / `Detais` / `Open Table` (Első ikon a táblázat fölött)
@@ -23,10 +25,34 @@ Tegyük a szöveget `¶` és `§` közé.
 ```
 
 ## Alcím
-Tegyük a szöveget `####` és `/####` közé. Az alcímet nem szükséges bekezdésbe foglalni.
+Tegyük a szöveget `####` és `/####` közé. Az alcímet nem szükséges bekezdésbe foglalni. Önálló sorban fog megjelenni.
 
 ### Példa
 ```
 #### Alcím /####
 ¶Lorem ipsum.§
+```
+
+## Dőlt szöveg
+Tegyük a szöveget `*` és `/*` közé.
+
+### Példa
+```
+¶Lorem *ipsum/*.§
+```
+
+## Félkövér szöveg
+Tegyük a szöveget `**` és `/**` közé.
+
+### Példa
+```
+¶Lorem *ipsum/*.§
+```
+
+## Hivatkozás
+Szimpla zárójelbe (`()`) tegyük a szöveget, amit kattinhatóvá szeretnénk tenni. Magát a hivatkozást pedig szögletes zárójelbe tegyük (`[]`). A szögletes zárójelben lévő rész nem lesz látható.
+
+### Példa
+```
+¶Kattints (ide)[http://www.kantoratus.hu/].§
 ```
