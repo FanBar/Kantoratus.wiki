@@ -15,8 +15,19 @@ A `Description` mezőben lehetőségünk van formázni a szöveget a következő
 
 ## Bekezdések
 Tegyük a szöveget `¶` és `§` közé.
+
 ### Példa
 ```
+¶Lorem ipsum.§
+¶Dolor sit amet.§
+```
+
+## Alcím
+Tegyük a szöveget `####` és `/####` közé. Az alcímet nem szükséges bekezdésbe foglalni.
+
+### Példa
+```
+#### Alcím /####
 ¶Lorem ipsum.§
 ¶Dolor sit amet.§
 ```
