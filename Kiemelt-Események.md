@@ -5,13 +5,13 @@
 A táblázatban nem Év/Sorrend sorrendben jelennek meg az események, hanem a hozzáadás sorrendjében. A weboldalon már Év/Sorrend sorrendben fognak megjelenni.
 
 # Új esemény létrehozása
-1. Kattintsunk a `New...` gombra a táblázat fölött
-2. Szerkesszük meg az esemény részleteit.
+1. Kattintsunk a `New...` (táblázat fölötti ikon).
+2. [Szerkesszük meg az esemény részleteit]().
 
 # Szerkesztés
 Éretelemszerűen tölsük ki az új esemény részleteit. Ha olyan Year/Order párost használunk, ami már foglalt, akkor hibaüzenetet kapunk. Ha a listához egy közbülső eseményt szeretnénk hozzáadni, először növeljük az azt követő események sorrendjét, majd csak ezután tudjuk beszúrni az új eseményt.
 
-A `Description` mezőben lehetőségünk van formázni a szöveget.
+A `Description` mezőben lehetőségünk van formázni a szöveget a következőképpen:
 
 ## Bekezdések
 Tegyük a szöveget `¶` és `§` közé.
